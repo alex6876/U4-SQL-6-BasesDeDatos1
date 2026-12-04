@@ -11,3 +11,5 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 - **Consultas, filtros y ordenamientos (`SELECT`, `WHERE`, `DISTINCT`, `ORDER BY`):** Recuperacion de registros con seleccion de columnas, alias (`AS`), valores unicos (`DISTINCT`), condiciones lógicas (`AND`), busqueda por patrones (`LIKE`), comprobacion de nulos (`IS NOT NULL`) y ordenamiento ascendente (`ASC`) y descendente (`DESC`).
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion controlada del estado de tareas y observaciones de devolucion de recursos, y eliminacion puntual de registros en `Asignacion_Recursos` manteniendo la coherencia del modelo.
 
+
+<img width="309" height="71" alt="6" src="https://github.com/user-attachments/assets/09a992c5-de4f-4253-9def-45a539f4fa45" />
